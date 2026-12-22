@@ -3,7 +3,7 @@
   "name": "financial-summary-writer",
   "main": "src/writer.js",
   "compatibility_date": "2026-09-14",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "workers_dev": true,
   "observability": { "enabled": false },
   "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "dc58d3bb042a4024982a933747372ce9" }]

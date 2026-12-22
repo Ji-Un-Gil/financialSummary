@@ -38,6 +38,6 @@ export default new OAuthProvider({
   defaultHandler: authorizationHandler,
   authorizeEndpoint: '/authorize', tokenEndpoint: '/oauth/token', clientRegistrationEndpoint: '/oauth/register',
   scopesSupported: ['summary:write'], allowPlainPKCE: false,
-  clientIdMetadataDocumentEnabled: false,
+  clientIdMetadataDocumentEnabled: true,
   resourceMetadata: { resource: `${origin}/mcp`, authorization_servers: [origin], scopes_supported: ['summary:write'], resource_name: 'Financial Summary Writer' },
 });
